@@ -1,5 +1,12 @@
 # prefer-html-output
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Made for Claude Code](https://img.shields.io/badge/Made_for-Claude_Code-D97757?logo=anthropic&logoColor=white)](https://claude.com/claude-code)
+[![Based on html-effectiveness](https://img.shields.io/badge/Based_on-html--effectiveness-2563EB)](https://github.com/ThariqS/html-effectiveness)
+[![Languages](https://img.shields.io/badge/Lang-en_%2F_zh--CN-22C55E)](#)
+[![GitHub stars](https://img.shields.io/github/stars/Wechat-ggGitHub/prefer-html-output-skill?style=flat&color=FACC15)](https://github.com/Wechat-ggGitHub/prefer-html-output-skill/stargazers)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-A78BFA.svg)](https://github.com/Wechat-ggGitHub/prefer-html-output-skill/pulls)
+
 > A Claude Code skill that lets the agent decide when to render output as HTML instead of Markdown — based on [Thariq Shihipar's](https://x.com/trq212) [html-effectiveness](https://github.com/ThariqS/html-effectiveness) 20 examples.
 
 **Languages**: [English](./README.md) · [简体中文](./README.zh-CN.md)
